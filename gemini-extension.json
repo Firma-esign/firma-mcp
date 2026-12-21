@@ -1,0 +1,14 @@
+{
+  "name": "firma",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to the Firma.dev API and documentation through two hosted MCP servers.",
+  "mcpServers": {
+    "firma-api": {
+      "httpUrl": "https://mcp.firma.dev/mcp"
+    },
+    "firma-docs": {
+      "httpUrl": "https://docs.firma.dev/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
